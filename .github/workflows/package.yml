@@ -6,6 +6,9 @@ name: Package (.deb)
 # release of that tag. This automates the package generation step towards
 # publishing official PX4-hosted packages.
 on:
+  push:
+    branches:
+      - 'test/**'
   workflow_call:
     inputs:
       tag:
